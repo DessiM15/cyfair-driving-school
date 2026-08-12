@@ -814,7 +814,7 @@ export const es: Dictionary = {
     contactTitle: "Contacto",
     areasTitle: "Áreas de servicio",
     rightsReserved: "Todos los derechos reservados.",
-    poweredBy: "Desarrollado por",
+    poweredBy: "Sitio web por",
     privacy: "Aviso de privacidad",
     languageLabel: "Idioma",
     imageNotice: "Las fotografías son ilustrativas.",

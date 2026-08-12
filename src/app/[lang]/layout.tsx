@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     template: `%s | ${business.name}`,
   },
   applicationName: business.name,
-  authors: [{ name: business.agency.name, url: business.agency.url }],
+  authors: [{ name: business.agency.legalName, url: business.agency.url }],
   formatDetection: { telephone: true },
 };
 

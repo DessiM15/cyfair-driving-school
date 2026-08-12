@@ -805,7 +805,7 @@ export const en = {
     contactTitle: "Contact",
     areasTitle: "Service areas",
     rightsReserved: "All rights reserved.",
-    poweredBy: "Powered by",
+    poweredBy: "Website by",
     privacy: "Privacy Policy",
     languageLabel: "Language",
     imageNotice: "Photography is illustrative.",

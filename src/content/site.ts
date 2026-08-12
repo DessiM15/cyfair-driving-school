@@ -44,7 +44,11 @@ export const business = {
   },
 
   agency: {
+    // `name` is what we hyperlink in the footer; `legalName` is the full
+    // registered name used for plain-text credits and metadata.
     name: "Smart Scale",
+    suffix: ", LLC",
+    legalName: "Smart Scale, LLC",
     url: "https://smartscaleagent.com",
   },
 } as const;

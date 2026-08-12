@@ -146,6 +146,7 @@ export function Footer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
               >
                 {business.agency.name}
               </a>
+              {business.agency.suffix}
             </p>
           </div>
         </div>
