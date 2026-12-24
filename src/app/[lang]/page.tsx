@@ -227,15 +227,9 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
               />
               <Reveal delay={0.14}>
                 <div className="mt-8">
-                  <ButtonLink
-                    href={business.onlineCoursePartner.url}
-                    external
-                    variant="primary"
-                    size="lg"
-                  >
+                  <ButtonLink href={localePath("/contact-us", lang)} variant="primary" size="lg">
                     {dict.home.online.cta}
                   </ButtonLink>
-                  <p className="mt-3 text-sm text-muted">{business.onlineCoursePartner.name}</p>
                 </div>
               </Reveal>
             </div>

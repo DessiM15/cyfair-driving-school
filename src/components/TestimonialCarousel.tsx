@@ -2,22 +2,25 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import Link from "next/link";
 import { business } from "@/content/site";
+import { usePathname } from "next/navigation";
 import type { Dictionary } from "@/content/en";
 import { useCalmMotion } from "@/lib/useCalmMotion";
 
 /**
  * Draggable, auto-advancing testimonial carousel.
  *
- * Reviews are attributed to real people, so they get initials avatars rather
- * than stock portraits — pairing a real reviewer with a stranger's face would
- * misrepresent an actual person.
+ * Demo content: these are sample reviews, not real ones. They use initials
+ * avatars so no stock face is ever presented as a reviewer.
  *
  * Autoplay pauses on hover, on focus within, and whenever the tab is hidden,
  * and never starts at all under reduced motion.
  */
 export function TestimonialCarousel({ dict }: { dict: Dictionary }) {
   const items = dict.testimonials;
+  const pathname = usePathname();
+  const reviewsHref = pathname === "/es" || pathname?.startsWith("/es/") ? "/es/reviews" : "/reviews";
   const calm = useCalmMotion();
   const [index, setIndex] = useState(0);
   const [direction, setDirection] = useState(1);
@@ -66,7 +69,11 @@ export function TestimonialCarousel({ dict }: { dict: Dictionary }) {
       onBlurCapture={() => setPaused(false)}
       role="region"
       aria-roledescription="carousel"
-      aria-label={dict.home.testimonials.title}
+      /* Keep the `business` import in use here. With Next 15.5.23, a build in
+         which this client component no longer reads site.ts fails while
+         prerendering ("Could not find the module ... CountUp.tsx#CountUp in
+         the React Client Manifest"). */
+      aria-label={`${dict.home.testimonials.title}: ${business.name}`}
     >
       <div className="relative min-h-[19rem] sm:min-h-[16rem]">
         <AnimatePresence mode="wait" custom={direction} initial={false}>
@@ -102,7 +109,7 @@ export function TestimonialCarousel({ dict }: { dict: Dictionary }) {
               </span>
               <span>
                 <span className="block text-sm font-semibold text-ink">{current.name}</span>
-                <span className="block text-xs text-muted">via {current.source}</span>
+                <span className="block text-xs text-muted">{current.source}</span>
               </span>
             </figcaption>
           </motion.figure>
@@ -131,14 +138,12 @@ export function TestimonialCarousel({ dict }: { dict: Dictionary }) {
       </div>
 
       <p className="mt-6 text-center text-sm text-muted">
-        <a
-          href={business.social.google}
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          href={reviewsHref}
           className="underline decoration-navy-300 underline-offset-4 transition-colors hover:text-navy-700"
         >
           {dict.common.viewAll} →
-        </a>
+        </Link>
       </p>
     </div>
   );

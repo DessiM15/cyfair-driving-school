@@ -77,14 +77,6 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
                         {t.details.visitTitle}
                       </p>
                       <address className="mt-1.5 not-italic leading-relaxed text-ink-soft">{fullAddress}</address>
-                      <a
-                        href={`https://maps.google.com/?q=${encodeURIComponent(fullAddress)}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-2 inline-block text-sm font-medium text-navy-700 underline decoration-navy-300 underline-offset-4"
-                      >
-                        Google Maps →
-                      </a>
                     </div>
 
                     <div>
@@ -92,18 +84,15 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
                         {t.details.followTitle}
                       </p>
                       <div className="mt-2 flex gap-4">
+                        {/* Demo: these links are part of the design and go nowhere. */}
                         <a
-                          href={business.social.facebook}
-                          target="_blank"
-                          rel="noopener noreferrer"
+                          href="#"
                           className="text-navy-700 underline decoration-navy-300 underline-offset-4"
                         >
                           Facebook
                         </a>
                         <a
-                          href={business.social.google}
-                          target="_blank"
-                          rel="noopener noreferrer"
+                          href="#"
                           className="text-navy-700 underline decoration-navy-300 underline-offset-4"
                         >
                           Google

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion } from "motion/react";
 import { cities } from "@/content/cities";
-import { roadTestSites } from "@/content/site";
+import { business, roadTestSites } from "@/content/site";
 import { localePath, type Lang } from "@/lib/i18n";
 import { useCalmMotion } from "@/lib/useCalmMotion";
 
@@ -59,7 +59,7 @@ export function CoverageMap({ lang, compact = false }: { lang: Lang; compact?: b
             of a network rather than scattered dots. */}
         {shown.map((city, i) => {
           const p = project(city.lat, city.lng);
-          const center = project(29.8637, -95.6402);
+          const center = project(business.geo.lat, business.geo.lng);
           return (
             <motion.line
               key={`line-${city.slug}`}

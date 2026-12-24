@@ -71,14 +71,12 @@ export default async function LocationsPage({ params }: { params: Promise<{ lang
                     {business.phoneAlt}
                   </a>
                 </div>
-                <a
-                  href={`https://maps.google.com/?q=${encodeURIComponent(fullAddress)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href={localePath("/contact-us", lang)}
                   className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-navy-700 underline decoration-navy-300 underline-offset-4"
                 >
-                  Google Maps →
-                </a>
+                  {dict.nav.contact} →
+                </Link>
               </div>
             </Reveal>
 

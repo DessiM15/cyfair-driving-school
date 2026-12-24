@@ -8,7 +8,7 @@ import { Reveal, RevealGroup, RevealItem } from "@/components/motion/Reveal";
 import { ButtonLink, CallButton } from "@/components/ui/Button";
 import { CheckList, Figure, CheckIcon } from "@/components/ui/Bits";
 
-import { business, pricing, roadTestSites } from "@/content/site";
+import { SITE_URL, business, pricing, roadTestSites } from "@/content/site";
 import { getDictionary, isLang, localePath, type Lang } from "@/lib/i18n";
 import { buildMetadata, breadcrumbSchema, JsonLd } from "@/lib/seo";
 
@@ -175,7 +175,7 @@ export default async function RoadTestsPage({ params }: { params: Promise<{ lang
               priceCurrency: "USD",
               availability: "https://schema.org/InStock",
             },
-            provider: { "@id": "https://www.cyfairdrivingschool.com/#organization" },
+            provider: { "@id": `${SITE_URL}/#organization` },
           },
           breadcrumbSchema(lang, [
             { name: dict.nav.home, route: "/" },

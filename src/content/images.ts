@@ -3,7 +3,7 @@
  * attribution required); credit is recorded anyway so it can be surfaced if the
  * owner wants to, and so each file can be traced back to its source.
  *
- * IMPORTANT: none of these people are Cy Fair staff or students. Never caption a
+ * IMPORTANT: these are stock photos of strangers. Never caption a
  * stock photo with a real person's name. See REPLACE-IMAGES.md for the shortlist
  * of slots that should become real photography before launch.
  */

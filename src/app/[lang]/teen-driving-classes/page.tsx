@@ -127,7 +127,7 @@ export default async function TeenPage({ params }: { params: Promise<{ lang: str
                 <p className="mt-4 max-w-xl leading-relaxed text-white/70">{dict.home.online.body}</p>
               </div>
               <div className="md:col-span-4 md:text-right">
-                <ButtonLink href={business.onlineCoursePartner.url} external variant="light" size="lg">
+                <ButtonLink href={localePath("/contact-us", lang)} variant="light" size="lg">
                   {dict.home.online.cta}
                 </ButtonLink>
               </div>

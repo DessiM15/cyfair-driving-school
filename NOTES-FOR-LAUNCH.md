@@ -1,100 +1,48 @@
-# Notes for launch
+# Notes: turning this demo into a real site
 
-Things that need a decision, a real asset, or the owner's confirmation before this goes live. Ordered by how much they matter.
+This repository is a design sample for a made-up business, Marlow Lane Driving School. If the design is reused for a real client, these are the things to replace or switch on.
 
----
+## 1. Identity and facts
 
-## 1. A factual inconsistency on the current site — needs confirming
+Everything in `src/content/site.ts` is a placeholder: name, phone numbers (reserved 555-01xx range), address, founding year, prices, course hours and road test sites. Replace them with the client's confirmed facts. Add the client's TDLR licence number wherever they want it shown; the demo shows none.
 
-The live teens page currently says:
+The logo is drawn in `src/components/Logo.tsx`, with a standalone copy in `assets/marlow-lane-logo.svg` and the favicon in `src/app/icon.svg`.
 
-> "The class is a **26 hour** course, which is separated into **24 hours** in the classroom and **14 hours** of in-car training."
+## 2. Reviews
 
-24 + 14 = 38, not 26, so those three numbers cannot all be correct. Drivers-ed hours are a TDLR-regulated claim, so nothing was guessed.
+The three reviews in `en.ts` and `es.ts` are labelled samples with no names. Replace them with real reviews only with the reviewer's words unchanged and the source stated.
 
-**What this site does:** publishes only the components — *24 hours classroom, 14 hours in-car (7 behind-the-wheel + 7 observation)* — and states no total.
+## 3. Search engines
 
-**What's needed:** the correct figures from the owner. Fix in `src/content/site.ts` → `teenCourse`; it updates every page and the chatbot at once.
+The demo is blocked from search engines in three places. All three must change before a real launch:
 
----
+- `src/app/robots.ts` (disallow all)
+- `src/app/[lang]/layout.tsx` (`robots: { index: false, follow: false }`)
+- `src/lib/seo.tsx` in `buildMetadata` (same setting per page)
 
-## 2. Photography is stock — swap the ones that imply staff
+Also set `SITE_URL` in `src/content/site.ts` to the real domain.
 
-All 41 photos are Pexels-licensed (free for commercial use, no attribution required). Nobody pictured is a Cy Fair instructor, student, or vehicle.
+## 4. Contact form and chatbot
 
-Handled carefully already:
-- No stock face is ever captioned with a real person's name.
-- The three Google reviews use **initials avatars**, not stock portraits — pairing a real reviewer's name with a stranger's photo would misrepresent an actual person.
-- `/meet-the-team` does **not** invent instructor profiles. It says profiles are being prepared and points to the phone number.
+Neither sends anything. Both validate, show a success state and say on screen that nothing was sent.
 
-**Highest value to replace with real photos** (in `public/images/`, keep the same filenames and everything updates):
+- Form: `src/components/ContactForm.tsx`, `submit()`.
+- Chatbot: `src/lib/chat.ts`, `findAnswer()`. It is keyword matching against `src/content/knowledge.ts`, run in the browser, with no outside service. Lead capture is in `ChatWidget.tsx`, `submitLead()`.
 
-| File | Currently | Should become |
-|---|---|---|
-| `lesson-coaching.jpg` | stock instructor in passenger seat | a real instructor teaching |
-| `lesson-passenger.jpg` | stock | real instructor |
-| `lesson-discuss.jpg` | stock | real instructor |
-| `car-white.jpg` `car-parked.jpg` `car-lot.jpg` | generic sedans | the actual school vehicles |
-| `class-diverse.jpg` `class-teacher.jpg` `class-lecture.jpg` | stock classrooms | the actual classroom |
-| `houston-heights.jpg` | real Houston Heights photo | fine as-is, or the office exterior |
+Before connecting either to an outside service for a client, check that service's terms on data use.
 
-Alt text lives in `src/content/images.ts` (English and Spanish per image) — update it when a photo changes.
+## 5. Links that go nowhere on purpose
 
-**Hero video** (`public/video/hero.mp4`) is a sunny American street. It was deliberately trimmed to a segment with no identifiable storefronts, after an earlier cut showed an "Orange County" sign. Replace with local Houston footage when available.
+The social icons in the footer, the "Follow us" links on the contact page and the online course buttons point to `#` or to the contact page. Point them at the client's real profiles and pages.
 
----
+## 6. Photography and video
 
-## 3. The Spanish needs a native-speaker read
+All photos are Pexels-licensed stock, and the hero video is generic street footage. Replace with the client's own. Alt text lives in `src/content/images.ts` in both languages.
 
-Written in neutral Latin American Spanish (the Houston default), not machine-translated. It should still be reviewed by a native speaker before launch.
+## 7. Spanish
 
-Everything is in **one file**: `src/content/es.ts`. No component contains Spanish, so edits are safe and fast.
-
-The three testimonials are intentionally left **in English** in the Spanish dictionary — they are direct quotes from real reviewers, and translating what someone actually said would misrepresent them.
-
----
-
-## 4. The contact form and chatbot do not send anything yet
-
-This was the agreed demo scope. Both validate properly and show real success states, and **both say plainly on screen that nothing was sent** — no one is misled into thinking a message arrived.
-
-**To make the form live:** `src/components/ContactForm.tsx` → `submit()`. Replace the `setTimeout` with a POST to an API route, then send from there (Resend, Formspree, whatever the owner prefers). The payload is already assembled in `values`.
-
-**To make the chatbot live:** `src/lib/chat.ts` → `findAnswer()`. Replace its body with a Claude API call passing `src/content/knowledge.ts` as context. The widget only depends on the returned shape, so nothing else changes. Lead capture is in `ChatWidget.tsx` → `submitLead()`.
-
-Remove the "Demo" badge (`dict.chatbot.demoBadge`) and the form notice (`dict.contact.form.demoNotice`) once they're wired up.
-
----
-
-## 5. Pricing is mostly hidden — that likely costs leads
-
-Only the road test price ($75, up to 3 attempts) is published on the current site, so it's the only one published here.
-
-Teen, adult, and defensive driving currently render "call for current pricing". Competitors who publish prices tend to win comparison shoppers, so it's worth asking the owner for real numbers.
-
-**To add one:** `src/content/site.ts` → `pricing`, change `null` to a number. It renders automatically; no design work needed.
-
----
-
-## 6. Content the current site doesn't have
-
-Worth collecting from the owner:
-
-- **Hours of operation** — not published anywhere on the current site. Would improve the Google Business listing and the `LocalBusiness` schema.
-- **Instructor bios and photos** — `/meet-the-team` is ready for them.
-- **More reviews** — only three exist on the current site. The design handles any number.
-- **Privacy policy** — the current text is a reasonable placeholder but is marked as such on the page and should be reviewed properly.
-
----
-
-## 7. Redirects
-
-`next.config.ts` already redirects the old footer URLs (`/about-us/contact-us`, `/about-us/reviews`, etc.) to their new flatter equivalents, so existing inbound links don't 404.
-
-All other slugs are unchanged from the current site, so search rankings carry over.
-
----
+Written in neutral Latin American Spanish. Have a native speaker read `src/content/es.ts` before a real launch.
 
 ## 8. Analytics
 
-None installed — no tracking scripts, no cookie banner required. If the owner wants analytics, Vercel Analytics is one line in the layout and is cookieless.
+None installed, and no cookie banner is needed.

@@ -48,6 +48,8 @@ export const metadata: Metadata = {
   applicationName: business.name,
   authors: [{ name: business.agency.legalName, url: business.agency.url }],
   formatDetection: { telephone: true },
+  // Demo site: never indexable.
+  robots: { index: false, follow: false },
 };
 
 export function generateStaticParams() {

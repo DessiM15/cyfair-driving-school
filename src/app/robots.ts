@@ -1,10 +1,8 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/content/site";
 
+/** Demo site: keep every crawler out. */
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [{ userAgent: "*", allow: "/" }],
-    sitemap: `${SITE_URL}/sitemap.xml`,
-    host: SITE_URL,
+    rules: [{ userAgent: "*", disallow: "/" }],
   };
 }

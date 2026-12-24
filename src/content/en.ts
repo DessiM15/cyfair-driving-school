@@ -1,11 +1,10 @@
 import { business, fullAddress, pricing, teenCourse, adultCourse } from "./site";
 
 /**
- * English dictionary — the source of truth for all site copy.
+ * English dictionary, the source of truth for all site copy.
  *
- * Every fact, price, requirement and testimonial here comes from
- * cyfairdrivingschool.com. Headlines, section intros and connective prose are
- * newly written, but no claim, credential or statistic has been invented.
+ * DEMO CONTENT. Marlow Lane Driving School is a made-up business. Course hours,
+ * prices and reviews are sample content, not facts about any real school.
  */
 export const en = {
   langName: "English",
@@ -81,7 +80,7 @@ export const en = {
       title: "Safe Driving.",
       titleAccent: "Bright Future.",
       subtitle:
-        "TDLR-approved driver education, patient instructors and DPS-authorized road tests — serving families across the greater Houston area since 2014.",
+        "TDLR-approved driver education, patient instructors and DPS-authorized road tests — serving families across the greater Houston area since 2012.",
       primaryCta: "Request a class time",
       secondaryCta: `Call ${business.phone}`,
       scrollHint: "Scroll to explore",
@@ -105,7 +104,7 @@ export const en = {
       eyebrow: "Who we are",
       title: "A driving school built around patient, personal teaching",
       body: [
-        "Learning to drive is a milestone — and for most families, a nerve-wracking one. Since 2014 we have helped teens and adults across the greater Houston area earn their licence with courses that are approved, instructors who are patient, and scheduling that works around real life.",
+        "Learning to drive is a milestone — and for most families, a nerve-wracking one. Since 2012 we have helped teens and adults across the greater Houston area earn their licence with courses that are approved, instructors who are patient, and scheduling that works around real life.",
         "Whether you are a parent booking a first course, an adult driver getting licensed later in life, or a student who just needs a road test, there is a clear path here for you.",
       ],
     },
@@ -161,7 +160,7 @@ export const en = {
         { title: "STATE-APPROVED", body: "Meets all TDLR requirements" },
         { title: "TRUSTED & RELIABLE", body: "Taught by certified driving experts" },
       ],
-      cta: "Visit the online course",
+      cta: "Ask about the online course",
     },
     why: {
       eyebrow: "The difference",
@@ -218,7 +217,7 @@ export const en = {
         {
           n: "05",
           title: "Road test",
-          body: `Take your DPS-authorized road test with us at Queenston, Eldridge or Barker Cypress — $${pricing.roadTest.price}, with up to ${pricing.roadTest.attempts} chances to pass.`,
+          body: `Take your DPS-authorized road test with us at Northwest Houston, West Houston or Cypress — $${pricing.roadTest.price}, with up to ${pricing.roadTest.attempts} chances to pass.`,
         },
         {
           n: "06",
@@ -236,7 +235,7 @@ export const en = {
     testimonials: {
       eyebrow: "Reviews",
       title: "What our students say",
-      subtitle: "Reviews from our Google Business profile.",
+      subtitle: "Sample reviews, shown for demonstration only.",
     },
     areas: {
       eyebrow: "Where we teach",
@@ -304,7 +303,7 @@ export const en = {
       },
       {
         q: "Do you offer road tests?",
-        a: `Yes. We are authorized to conduct DPS road tests at our Queenston, Eldridge and Barker Cypress locations, seven days a week. The road test is $${pricing.roadTest.price} with up to ${pricing.roadTest.attempts} chances to pass.`,
+        a: `Yes. We are authorized to conduct DPS road tests at our Northwest Houston, West Houston and Cypress locations, seven days a week. The road test is $${pricing.roadTest.price} with up to ${pricing.roadTest.attempts} chances to pass.`,
       },
       {
         q: "Can you help students with learning disabilities?",
@@ -361,11 +360,11 @@ export const en = {
 
   roadTests: {
     metaTitle: "Authorized DPS Road Tests in Houston & Cypress",
-    metaDescription: `DPS-authorized road tests at our Queenston, Eldridge and Barker Cypress locations, seven days a week. $${pricing.roadTest.price} with up to ${pricing.roadTest.attempts} chances to pass.`,
+    metaDescription: `DPS-authorized road tests at our Northwest Houston, West Houston and Cypress locations, seven days a week. $${pricing.roadTest.price} with up to ${pricing.roadTest.attempts} chances to pass.`,
     hero: {
       eyebrow: "DPS authorized",
       title: "Authorized DPS Road Tests in Houston & Cypress!",
-      subtitle: "DPS Authorized road tests are available at our Queenston, Eldridge, and Barker Cypress locations. We have openings 7 Days Per Week!",
+      subtitle: "DPS Authorized road tests are available at our Northwest Houston, West Houston and Cypress locations. We have openings 7 Days Per Week!",
     },
     price: {
       label: "The DPS-approved Road Test",
@@ -424,7 +423,7 @@ export const en = {
       body: "Work through our interactive checklist and know for certain before you turn up.",
       cta: "Open the readiness checklist",
     },
-    cta: { title: "Call Us Now!", body: "Book your road test at Queenston, Eldridge or Barker Cypress." },
+    cta: { title: "Call Us Now!", body: "Book your road test at Northwest Houston, West Houston or Cypress." },
   },
 
   defensive: {
@@ -452,9 +451,9 @@ export const en = {
   },
 
   instructors: {
-    metaTitle: "Driving Instructor Training & Careers | Cy Fair Driving School",
+    metaTitle: "Driving Instructor Training & Careers | Marlow Lane Driving School",
     metaDescription:
-      "Instructor training, continuing education and contractor opportunities with Cy Fair Driving School in the greater Houston area.",
+      "Instructor training, continuing education and contractor opportunities with Marlow Lane Driving School in the greater Houston area.",
     hero: {
       eyebrow: "For instructors",
       title: "Build a career teaching people to drive",
@@ -475,15 +474,15 @@ export const en = {
       items: [
         "A steady stream of students across 28 communities",
         "Flexible scheduling — day, evening and weekend work",
-        "A school that has been part of the Houston community since 2014",
+        "A school that has been part of the Houston community since 2012",
       ],
     },
     cta: { title: "Interested in joining us?", body: "Call us or send your details and we'll be in touch." },
   },
 
   payments: {
-    metaTitle: "Online Payments | Cy Fair Driving School",
-    metaDescription: "Payment options for Cy Fair Driving School — credit and debit cards and Zelle.",
+    metaTitle: "Online Payments | Marlow Lane Driving School",
+    metaDescription: "Payment options for Marlow Lane Driving School — credit and debit cards and Zelle.",
     hero: {
       eyebrow: "Payments",
       title: "Online Payments",
@@ -495,9 +494,9 @@ export const en = {
   },
 
   locations: {
-    metaTitle: "Approved Road Test Locations | Cy Fair Driving School",
+    metaTitle: "Approved Road Test Locations | Marlow Lane Driving School",
     metaDescription:
-      "Our DPS-authorized road test locations in Houston: Queenston, Eldridge and Barker Cypress. Open seven days a week.",
+      "Our DPS-authorized road test locations in Houston: Northwest Houston, West Houston and Cypress. Open seven days a week.",
     hero: {
       eyebrow: "Locations",
       title: "Approved Road Test Locations",
@@ -511,18 +510,18 @@ export const en = {
   },
 
   about: {
-    metaTitle: "About Cy Fair Driving School | Houston & Cypress",
+    metaTitle: "About Marlow Lane Driving School | Houston & Cypress",
     metaDescription:
-      "Cy Fair Driving School offers quality driver education and DPS road tests for teens and adults across the greater Houston area. Serving families since 2014.",
+      "Marlow Lane Driving School offers quality driver education and DPS road tests for teens and adults across the greater Houston area. Serving families since 2012.",
     hero: {
       eyebrow: "About us",
       title: "Quality driver education for Houston families",
       subtitle: `${business.name} offers quality driver education and DPS road tests for both teens and adult drivers across the greater Houston area.`,
     },
     story: {
-      title: "Part of the Houston community since 2014",
+      title: "Part of the Houston community since 2012",
       body: [
-        "We opened our doors in 2014 with a simple goal: teach people to drive properly, and treat them well while we do it. Since then we have worked with teens taking their very first lesson, adults getting licensed later in life, and drivers who just needed someone patient in the passenger seat.",
+        "We opened our doors in 2012 with a simple goal: teach people to drive properly, and treat them well while we do it. Since then we have worked with teens taking their very first lesson, adults getting licensed later in life, and drivers who just needed someone patient in the passenger seat.",
         "Today we serve 28 communities across the greater Houston area, offer classes in English and Spanish, and conduct DPS-authorized road tests at three locations seven days a week.",
       ],
     },
@@ -550,8 +549,8 @@ export const en = {
   },
 
   team: {
-    metaTitle: "Meet the Team | Cy Fair Driving School",
-    metaDescription: "Meet the instructors behind Cy Fair Driving School in Houston and Cypress.",
+    metaTitle: "Meet the Team | Marlow Lane Driving School",
+    metaDescription: "Meet the instructors behind Marlow Lane Driving School in Houston and Cypress.",
     hero: {
       eyebrow: "Our people",
       title: "Meet the Team",
@@ -563,15 +562,15 @@ export const en = {
   },
 
   reviews: {
-    metaTitle: "Reviews | Cy Fair Driving School",
-    metaDescription: "Read what students and parents say about Cy Fair Driving School in Houston and Cypress.",
-    hero: { eyebrow: "Reviews", title: "What our students say", subtitle: "Reviews from our Google Business profile." },
-    cta: { title: "Had a good experience?", body: "We would be grateful if you left us a review on Google." },
+    metaTitle: "Reviews | Marlow Lane Driving School",
+    metaDescription: "Read what students and parents say about Marlow Lane Driving School in Houston and Cypress.",
+    hero: { eyebrow: "Reviews", title: "What our students say", subtitle: "Sample reviews, shown for demonstration only." },
+    cta: { title: "Had a good experience?", body: "We would be grateful if you told us about it." },
   },
 
   careers: {
-    metaTitle: "Careers | Cy Fair Driving School",
-    metaDescription: "Career and contractor opportunities with Cy Fair Driving School in the greater Houston area.",
+    metaTitle: "Careers | Marlow Lane Driving School",
+    metaDescription: "Career and contractor opportunities with Marlow Lane Driving School in the greater Houston area.",
     hero: {
       eyebrow: "Careers",
       title: "Work with us",
@@ -581,7 +580,7 @@ export const en = {
   },
 
   contact: {
-    metaTitle: "Contact Cy Fair Driving School | Houston & Cypress",
+    metaTitle: "Contact Marlow Lane Driving School | Houston & Cypress",
     metaDescription: `Call ${business.phone} or send us a message. ${fullAddress}.`,
     hero: {
       eyebrow: "Get in touch",
@@ -622,8 +621,8 @@ export const en = {
   },
 
   privacy: {
-    metaTitle: "Privacy Policy | Cy Fair Driving School",
-    metaDescription: "How Cy Fair Driving School handles the information you share with us.",
+    metaTitle: "Privacy Policy | Marlow Lane Driving School",
+    metaDescription: "How Marlow Lane Driving School handles the information you share with us.",
     hero: { eyebrow: "Legal", title: "Privacy Policy", subtitle: "How we handle the information you share with us." },
     sections: [
       {
@@ -648,7 +647,7 @@ export const en = {
   },
 
   quiz: {
-    metaTitle: "Find Your Course | Cy Fair Driving School",
+    metaTitle: "Find Your Course | Marlow Lane Driving School",
     metaDescription: "Answer three quick questions and we'll recommend the right driver education course for you.",
     hero: {
       eyebrow: "Course finder",
@@ -718,7 +717,7 @@ export const en = {
   },
 
   checklist: {
-    metaTitle: "Texas Road Test Readiness Checklist | Cy Fair Driving School",
+    metaTitle: "Texas Road Test Readiness Checklist | Marlow Lane Driving School",
     metaDescription:
       "An interactive checklist of everything you need to bring to your Texas DPS road test, by age group. Know you're ready before you arrive.",
     hero: {
@@ -739,7 +738,7 @@ export const en = {
     ],
     progressLabel: "ready",
     allSetTitle: "You're ready.",
-    allSetBody: "Everything is ticked off. Call us to book your road test at Queenston, Eldridge or Barker Cypress.",
+    allSetBody: "Everything is ticked off. Call us to book your road test at Northwest Houston, West Houston or Cypress.",
     notReadyTitle: "Nearly there",
     notReadyBody: "Tick everything above and you're good to go. Call us if you're unsure about any item.",
     schoolVehicleNote: "School vehicles are offered at no extra cost — reserve in advance for guaranteed availability.",
@@ -748,7 +747,7 @@ export const en = {
   },
 
   serviceArea: {
-    metaTitlePattern: "Driving School in {city}, TX | Cy Fair Driving School",
+    metaTitlePattern: "Driving School in {city}, TX | Marlow Lane Driving School",
     metaDescriptionPattern:
       "Teen and adult drivers education, DPS road tests and defensive driving serving {city}, Texas. TDLR approved, classes in English and Spanish.",
     eyebrow: "Service area",
@@ -759,7 +758,7 @@ export const en = {
     servicesTitle: "What we offer in {city}",
     whyTitle: "Why {city} families choose us",
     otherAreasTitle: "Other communities we serve",
-    ctaTitle: "Teaching drivers in {city} since 2014",
+    ctaTitle: "Teaching drivers in {city} since 2012",
     ctaBody: "Call us to find the next class near you.",
     backToAll: "All service areas",
   },
@@ -806,13 +805,15 @@ export const en = {
     areasTitle: "Service areas",
     rightsReserved: "All rights reserved.",
     poweredBy: "Website by",
+    demoNoticeBefore: "Demo website designed by",
+    demoNoticeAfter: `. ${business.name} is not a real business.`,
     privacy: "Privacy Policy",
     languageLabel: "Language",
     imageNotice: "Photography is illustrative.",
   },
 
   notFound: {
-    metaTitle: "Page not found | Cy Fair Driving School",
+    metaTitle: "Page not found | Marlow Lane Driving School",
     title: "We couldn't find that page",
     body: "The page you're looking for may have moved. Try one of these instead, or give us a call.",
     home: "Back to home",
@@ -820,22 +821,22 @@ export const en = {
 
   testimonials: [
     {
-      name: "Zain Khan",
+      name: "Parent of a teen student",
       quote:
-        "The instructors here are the best around. Not only do they establish a personal connection to their students…",
-      source: "Google",
+        "Sample review text. A real review from a parent would appear here, describing the classes and the instructors.",
+      source: "Sample review",
     },
     {
-      name: "Onepumpbaby 2K",
+      name: "Adult student",
       quote:
-        "The instructors I've had were very calm and patient with me, which made me less nervous…",
-      source: "Google",
+        "Sample review text. A real review from an adult learner would appear here, describing the lessons and the road test.",
+      source: "Sample review",
     },
     {
-      name: "Syed Fahad",
+      name: "Teen student",
       quote:
-        "I had a great experience at Cyfair driving school. Mohammed Hoque is the best instructor…",
-      source: "Google",
+        "Sample review text. A real review from a teen driver would appear here, describing the behind the wheel training.",
+      source: "Sample review",
     },
   ],
 };

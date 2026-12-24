@@ -83,7 +83,7 @@ export const es: Dictionary = {
       title: "Maneja Seguro.",
       titleAccent: "Futuro Brillante.",
       subtitle:
-        "Educación vial aprobada por TDLR, instructores pacientes y exámenes de manejo autorizados por DPS — al servicio de las familias del área de Houston desde 2014.",
+        "Educación vial aprobada por TDLR, instructores pacientes y exámenes de manejo autorizados por DPS — al servicio de las familias del área de Houston desde 2012.",
       primaryCta: "Solicita un horario de clase",
       secondaryCta: `Llama al ${business.phone}`,
       scrollHint: "Desplázate para explorar",
@@ -107,7 +107,7 @@ export const es: Dictionary = {
       eyebrow: "Quiénes somos",
       title: "Una escuela de manejo basada en la enseñanza paciente y personal",
       body: [
-        "Aprender a manejar es un logro importante — y para la mayoría de las familias, también un momento de nervios. Desde 2014 hemos ayudado a adolescentes y adultos de toda el área de Houston a obtener su licencia con cursos aprobados, instructores pacientes y horarios que se ajustan a la vida real.",
+        "Aprender a manejar es un logro importante — y para la mayoría de las familias, también un momento de nervios. Desde 2012 hemos ayudado a adolescentes y adultos de toda el área de Houston a obtener su licencia con cursos aprobados, instructores pacientes y horarios que se ajustan a la vida real.",
         "Ya sea que seas un padre inscribiendo a tu hijo en su primer curso, un adulto obteniendo su licencia más tarde en la vida, o un estudiante que solo necesita presentar el examen de manejo, aquí hay un camino claro para ti.",
       ],
     },
@@ -163,7 +163,7 @@ export const es: Dictionary = {
         { title: "APROBADO POR EL ESTADO", body: "Cumple con todos los requisitos de TDLR" },
         { title: "CONFIABLE", body: "Impartido por expertos certificados en manejo" },
       ],
-      cta: "Visita el curso en línea",
+      cta: "Pregunta por el curso en línea",
     },
     why: {
       eyebrow: "La diferencia",
@@ -220,7 +220,7 @@ export const es: Dictionary = {
         {
           n: "05",
           title: "Examen de manejo",
-          body: `Presenta tu examen autorizado por DPS con nosotros en Queenston, Eldridge o Barker Cypress — $${pricing.roadTest.price}, con hasta ${pricing.roadTest.attempts} oportunidades para aprobar.`,
+          body: `Presenta tu examen autorizado por DPS con nosotros en Northwest Houston, West Houston o Cypress — $${pricing.roadTest.price}, con hasta ${pricing.roadTest.attempts} oportunidades para aprobar.`,
         },
         {
           n: "06",
@@ -238,7 +238,7 @@ export const es: Dictionary = {
     testimonials: {
       eyebrow: "Reseñas",
       title: "Lo que dicen nuestros estudiantes",
-      subtitle: "Reseñas de nuestro perfil de Google Business.",
+      subtitle: "Reseñas de muestra, solo para demostración.",
     },
     areas: {
       eyebrow: "Dónde enseñamos",
@@ -306,7 +306,7 @@ export const es: Dictionary = {
       },
       {
         q: "¿Ofrecen exámenes de manejo?",
-        a: `Sí. Estamos autorizados para aplicar exámenes de manejo DPS en nuestras ubicaciones de Queenston, Eldridge y Barker Cypress, siete días a la semana. El examen cuesta $${pricing.roadTest.price} e incluye hasta ${pricing.roadTest.attempts} oportunidades para aprobar.`,
+        a: `Sí. Estamos autorizados para aplicar exámenes de manejo DPS en nuestras ubicaciones de Northwest Houston, West Houston y Cypress, siete días a la semana. El examen cuesta $${pricing.roadTest.price} e incluye hasta ${pricing.roadTest.attempts} oportunidades para aprobar.`,
       },
       {
         q: "¿Pueden ayudar a estudiantes con dificultades de aprendizaje?",
@@ -363,12 +363,12 @@ export const es: Dictionary = {
 
   roadTests: {
     metaTitle: "Exámenes de manejo autorizados por DPS en Houston y Cypress",
-    metaDescription: `Exámenes de manejo autorizados por DPS en nuestras ubicaciones de Queenston, Eldridge y Barker Cypress, siete días a la semana. $${pricing.roadTest.price} con hasta ${pricing.roadTest.attempts} oportunidades para aprobar.`,
+    metaDescription: `Exámenes de manejo autorizados por DPS en nuestras ubicaciones de Northwest Houston, West Houston y Cypress, siete días a la semana. $${pricing.roadTest.price} con hasta ${pricing.roadTest.attempts} oportunidades para aprobar.`,
     hero: {
       eyebrow: "Autorizado por DPS",
       title: "¡Exámenes de manejo autorizados por DPS en Houston y Cypress!",
       subtitle:
-        "Los exámenes autorizados por DPS están disponibles en nuestras ubicaciones de Queenston, Eldridge y Barker Cypress. ¡Tenemos citas los 7 días de la semana!",
+        "Los exámenes autorizados por DPS están disponibles en nuestras ubicaciones de Northwest Houston, West Houston y Cypress. ¡Tenemos citas los 7 días de la semana!",
     },
     price: {
       label: "Examen de manejo aprobado por DPS",
@@ -427,7 +427,7 @@ export const es: Dictionary = {
       body: "Repasa nuestra lista interactiva y confírmalo antes de presentarte.",
       cta: "Abrir la lista de verificación",
     },
-    cta: { title: "¡Llámanos ahora!", body: "Agenda tu examen en Queenston, Eldridge o Barker Cypress." },
+    cta: { title: "¡Llámanos ahora!", body: "Agenda tu examen en Northwest Houston, West Houston o Cypress." },
   },
 
   defensive: {
@@ -455,9 +455,9 @@ export const es: Dictionary = {
   },
 
   instructors: {
-    metaTitle: "Capacitación y empleo para instructores | Cy Fair Driving School",
+    metaTitle: "Capacitación y empleo para instructores | Marlow Lane Driving School",
     metaDescription:
-      "Capacitación para instructores, educación continua y oportunidades para contratistas con Cy Fair Driving School en el área de Houston.",
+      "Capacitación para instructores, educación continua y oportunidades para contratistas con Marlow Lane Driving School en el área de Houston.",
     hero: {
       eyebrow: "Para instructores",
       title: "Construye una carrera enseñando a manejar",
@@ -478,15 +478,15 @@ export const es: Dictionary = {
       items: [
         "Un flujo constante de estudiantes en 28 comunidades",
         "Horarios flexibles — trabajo de día, tarde y fin de semana",
-        "Una escuela que forma parte de la comunidad de Houston desde 2014",
+        "Una escuela que forma parte de la comunidad de Houston desde 2012",
       ],
     },
     cta: { title: "¿Te interesa unirte?", body: "Llámanos o envíanos tus datos y nos pondremos en contacto." },
   },
 
   payments: {
-    metaTitle: "Pagos en línea | Cy Fair Driving School",
-    metaDescription: "Opciones de pago para Cy Fair Driving School — tarjetas de crédito y débito y Zelle.",
+    metaTitle: "Pagos en línea | Marlow Lane Driving School",
+    metaDescription: "Opciones de pago para Marlow Lane Driving School — tarjetas de crédito y débito y Zelle.",
     hero: {
       eyebrow: "Pagos",
       title: "Pagos en línea",
@@ -498,9 +498,9 @@ export const es: Dictionary = {
   },
 
   locations: {
-    metaTitle: "Ubicaciones aprobadas para el examen de manejo | Cy Fair Driving School",
+    metaTitle: "Ubicaciones aprobadas para el examen de manejo | Marlow Lane Driving School",
     metaDescription:
-      "Nuestras ubicaciones autorizadas por DPS en Houston: Queenston, Eldridge y Barker Cypress. Abierto los siete días de la semana.",
+      "Nuestras ubicaciones autorizadas por DPS en Houston: Northwest Houston, West Houston y Cypress. Abierto los siete días de la semana.",
     hero: {
       eyebrow: "Ubicaciones",
       title: "Ubicaciones aprobadas para el examen de manejo",
@@ -515,18 +515,18 @@ export const es: Dictionary = {
   },
 
   about: {
-    metaTitle: "Acerca de Cy Fair Driving School | Houston y Cypress",
+    metaTitle: "Acerca de Marlow Lane Driving School | Houston y Cypress",
     metaDescription:
-      "Cy Fair Driving School ofrece educación vial de calidad y exámenes de manejo DPS para adolescentes y adultos en toda el área de Houston. Al servicio de las familias desde 2014.",
+      "Marlow Lane Driving School ofrece educación vial de calidad y exámenes de manejo DPS para adolescentes y adultos en toda el área de Houston. Al servicio de las familias desde 2012.",
     hero: {
       eyebrow: "Nosotros",
       title: "Educación vial de calidad para las familias de Houston",
       subtitle: `${business.name} ofrece educación vial de calidad y exámenes de manejo DPS para adolescentes y adultos en toda el área de Houston.`,
     },
     story: {
-      title: "Parte de la comunidad de Houston desde 2014",
+      title: "Parte de la comunidad de Houston desde 2012",
       body: [
-        "Abrimos nuestras puertas en 2014 con una meta sencilla: enseñar a manejar bien y tratar bien a la gente mientras lo hacemos. Desde entonces hemos trabajado con adolescentes en su primera clase, adultos obteniendo su licencia más tarde en la vida y conductores que solo necesitaban a alguien paciente en el asiento del pasajero.",
+        "Abrimos nuestras puertas en 2012 con una meta sencilla: enseñar a manejar bien y tratar bien a la gente mientras lo hacemos. Desde entonces hemos trabajado con adolescentes en su primera clase, adultos obteniendo su licencia más tarde en la vida y conductores que solo necesitaban a alguien paciente en el asiento del pasajero.",
         "Hoy atendemos 28 comunidades en el área de Houston, ofrecemos clases en inglés y español, y aplicamos exámenes de manejo autorizados por DPS en tres ubicaciones los siete días de la semana.",
       ],
     },
@@ -554,8 +554,8 @@ export const es: Dictionary = {
   },
 
   team: {
-    metaTitle: "Conoce al equipo | Cy Fair Driving School",
-    metaDescription: "Conoce a los instructores de Cy Fair Driving School en Houston y Cypress.",
+    metaTitle: "Conoce al equipo | Marlow Lane Driving School",
+    metaDescription: "Conoce a los instructores de Marlow Lane Driving School en Houston y Cypress.",
     hero: {
       eyebrow: "Nuestra gente",
       title: "Conoce al equipo",
@@ -567,19 +567,19 @@ export const es: Dictionary = {
   },
 
   reviews: {
-    metaTitle: "Reseñas | Cy Fair Driving School",
-    metaDescription: "Lee lo que dicen los estudiantes y los padres sobre Cy Fair Driving School en Houston y Cypress.",
+    metaTitle: "Reseñas | Marlow Lane Driving School",
+    metaDescription: "Lee lo que dicen los estudiantes y los padres sobre Marlow Lane Driving School en Houston y Cypress.",
     hero: {
       eyebrow: "Reseñas",
       title: "Lo que dicen nuestros estudiantes",
-      subtitle: "Reseñas de nuestro perfil de Google Business.",
+      subtitle: "Reseñas de muestra, solo para demostración.",
     },
-    cta: { title: "¿Tuviste una buena experiencia?", body: "Te agradeceríamos mucho que nos dejaras una reseña en Google." },
+    cta: { title: "¿Tuviste una buena experiencia?", body: "Te agradeceríamos mucho que nos lo contaras." },
   },
 
   careers: {
-    metaTitle: "Empleo | Cy Fair Driving School",
-    metaDescription: "Oportunidades de empleo y contratación con Cy Fair Driving School en el área de Houston.",
+    metaTitle: "Empleo | Marlow Lane Driving School",
+    metaDescription: "Oportunidades de empleo y contratación con Marlow Lane Driving School en el área de Houston.",
     hero: {
       eyebrow: "Empleo",
       title: "Trabaja con nosotros",
@@ -589,7 +589,7 @@ export const es: Dictionary = {
   },
 
   contact: {
-    metaTitle: "Contacta a Cy Fair Driving School | Houston y Cypress",
+    metaTitle: "Contacta a Marlow Lane Driving School | Houston y Cypress",
     metaDescription: `Llama al ${business.phone} o envíanos un mensaje. ${fullAddress}.`,
     hero: {
       eyebrow: "Contáctanos",
@@ -631,8 +631,8 @@ export const es: Dictionary = {
   },
 
   privacy: {
-    metaTitle: "Aviso de privacidad | Cy Fair Driving School",
-    metaDescription: "Cómo maneja Cy Fair Driving School la información que compartes con nosotros.",
+    metaTitle: "Aviso de privacidad | Marlow Lane Driving School",
+    metaDescription: "Cómo maneja Marlow Lane Driving School la información que compartes con nosotros.",
     hero: { eyebrow: "Legal", title: "Aviso de privacidad", subtitle: "Cómo manejamos la información que compartes con nosotros." },
     sections: [
       {
@@ -657,7 +657,7 @@ export const es: Dictionary = {
   },
 
   quiz: {
-    metaTitle: "Encuentra tu curso | Cy Fair Driving School",
+    metaTitle: "Encuentra tu curso | Marlow Lane Driving School",
     metaDescription: "Responde tres preguntas rápidas y te recomendamos el curso de educación vial ideal para ti.",
     hero: {
       eyebrow: "Buscador de cursos",
@@ -727,7 +727,7 @@ export const es: Dictionary = {
   },
 
   checklist: {
-    metaTitle: "Lista de verificación para el examen de manejo de Texas | Cy Fair Driving School",
+    metaTitle: "Lista de verificación para el examen de manejo de Texas | Marlow Lane Driving School",
     metaDescription:
       "Una lista interactiva de todo lo que necesitas llevar a tu examen de manejo DPS en Texas, según tu edad. Confirma que estás listo antes de llegar.",
     hero: {
@@ -748,7 +748,7 @@ export const es: Dictionary = {
     ],
     progressLabel: "listo",
     allSetTitle: "¡Estás listo!",
-    allSetBody: "Ya está todo marcado. Llámanos para agendar tu examen en Queenston, Eldridge o Barker Cypress.",
+    allSetBody: "Ya está todo marcado. Llámanos para agendar tu examen en Northwest Houston, West Houston o Cypress.",
     notReadyTitle: "Casi listo",
     notReadyBody: "Marca todo lo de arriba y estarás listo. Llámanos si tienes dudas sobre algún punto.",
     schoolVehicleNote:
@@ -758,7 +758,7 @@ export const es: Dictionary = {
   },
 
   serviceArea: {
-    metaTitlePattern: "Escuela de Manejo en {city}, TX | Cy Fair Driving School",
+    metaTitlePattern: "Escuela de Manejo en {city}, TX | Marlow Lane Driving School",
     metaDescriptionPattern:
       "Educación vial para adolescentes y adultos, exámenes de manejo DPS y manejo defensivo al servicio de {city}, Texas. Aprobado por TDLR, clases en inglés y español.",
     eyebrow: "Área de servicio",
@@ -769,7 +769,7 @@ export const es: Dictionary = {
     servicesTitle: "Lo que ofrecemos en {city}",
     whyTitle: "Por qué las familias de {city} nos eligen",
     otherAreasTitle: "Otras comunidades que atendemos",
-    ctaTitle: "Enseñando a manejar en {city} desde 2014",
+    ctaTitle: "Enseñando a manejar en {city} desde 2012",
     ctaBody: "Llámanos para encontrar la próxima clase cerca de ti.",
     backToAll: "Todas las áreas de servicio",
   },
@@ -815,13 +815,15 @@ export const es: Dictionary = {
     areasTitle: "Áreas de servicio",
     rightsReserved: "Todos los derechos reservados.",
     poweredBy: "Sitio web por",
+    demoNoticeBefore: "Sitio web de demostración diseñado por",
+    demoNoticeAfter: `. ${business.name} no es un negocio real.`,
     privacy: "Aviso de privacidad",
     languageLabel: "Idioma",
     imageNotice: "Las fotografías son ilustrativas.",
   },
 
   notFound: {
-    metaTitle: "Página no encontrada | Cy Fair Driving School",
+    metaTitle: "Página no encontrada | Marlow Lane Driving School",
     title: "No encontramos esa página",
     body: "Puede que la página que buscas se haya movido. Prueba con una de estas opciones o llámanos.",
     home: "Volver al inicio",
@@ -829,20 +831,22 @@ export const es: Dictionary = {
 
   testimonials: [
     {
-      name: "Zain Khan",
+      name: "Madre de un estudiante adolescente",
       quote:
-        "The instructors here are the best around. Not only do they establish a personal connection to their students…",
-      source: "Google",
+        "Texto de reseña de muestra. Aquí aparecería la reseña real de una madre o un padre sobre las clases y los instructores.",
+      source: "Reseña de muestra",
     },
     {
-      name: "Onepumpbaby 2K",
-      quote: "The instructors I've had were very calm and patient with me, which made me less nervous…",
-      source: "Google",
+      name: "Estudiante adulto",
+      quote:
+        "Texto de reseña de muestra. Aquí aparecería la reseña real de un estudiante adulto sobre las lecciones y el examen de manejo.",
+      source: "Reseña de muestra",
     },
     {
-      name: "Syed Fahad",
-      quote: "I had a great experience at Cyfair driving school. Mohammed Hoque is the best instructor…",
-      source: "Google",
+      name: "Estudiante adolescente",
+      quote:
+        "Texto de reseña de muestra. Aquí aparecería la reseña real de un conductor adolescente sobre las prácticas al volante.",
+      source: "Reseña de muestra",
     },
   ],
 };

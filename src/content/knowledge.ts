@@ -65,8 +65,8 @@ export const knowledge: Entry[] = [
   {
     id: "road-test-locations",
     keywords: {
-      en: ["road test location", "where road test", "queenston", "eldridge", "barker", "test site", "dps location"],
-      es: ["donde examen", "ubicacion examen", "queenston", "eldridge", "barker", "sitio de examen", "lugar examen"],
+      en: ["road test location", "where road test", "northwest houston", "west houston", "test site", "dps location"],
+      es: ["donde examen", "ubicacion examen", "northwest houston", "west houston", "sitio de examen", "lugar examen"],
     },
     answer: {
       en: `We are DPS authorized to conduct road tests at our ${roadTestSites.join(", ")} locations, and we have openings 7 days per week.`,
@@ -104,8 +104,8 @@ export const knowledge: Entry[] = [
   {
     id: "location",
     keywords: {
-      en: ["where are you", "address", "located", "location", "office", "directions", "little york"],
-      es: ["donde estan", "direccion", "ubicados", "ubicacion", "oficina", "como llegar", "little york"],
+      en: ["where are you", "address", "located", "location", "office", "directions", "example parkway"],
+      es: ["donde estan", "direccion", "ubicados", "ubicacion", "oficina", "como llegar", "example parkway"],
     },
     answer: {
       en: `Our office is at ${fullAddress}. We also serve 28 communities across the greater Houston area, and conduct road tests at ${roadTestSites.join(", ")}.`,

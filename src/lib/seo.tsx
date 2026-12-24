@@ -16,7 +16,6 @@ export function buildMetadata({
   title,
   description,
   image = "/images/hero-poster.jpg",
-  noIndex = false,
 }: {
   lang: Lang;
   /** Canonical route without locale prefix, e.g. "/road-tests". */
@@ -24,7 +23,6 @@ export function buildMetadata({
   title: string;
   description: string;
   image?: string;
-  noIndex?: boolean;
 }): Metadata {
   const canonical = `${SITE_URL}${localePath(route, lang)}`;
 
@@ -55,9 +53,8 @@ export function buildMetadata({
       description,
       images: [image],
     },
-    robots: noIndex
-      ? { index: false, follow: false }
-      : { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+    // Demo site: never indexable.
+    robots: { index: false, follow: false },
   };
 }
 
@@ -70,7 +67,6 @@ const postal = {
   streetAddress: `${business.address.street}, ${business.address.suite}`,
   addressLocality: business.address.city,
   addressRegion: business.address.region,
-  postalCode: business.address.postalCode,
   addressCountry: business.address.country,
 };
 
@@ -95,7 +91,6 @@ export function organizationSchema(lang: Lang) {
     },
     image: `${SITE_URL}/images/hero-poster.jpg`,
     priceRange: "$$",
-    sameAs: [business.social.facebook],
     areaServed: cities.map((c) => ({
       "@type": "City",
       name: c.name,

@@ -38,7 +38,7 @@ export function StickyCallBar({ lang, dict }: { lang: Lang; dict: Dictionary }) 
           className="fixed inset-x-0 bottom-0 z-[75] border-t border-sand-dark/70 bg-paper/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-lg sm:hidden"
         >
           {/* Right padding keeps clear of the floating chat launcher. Sizes are
-              tuned so "832-632-8855" never wraps at 360px. */}
+              tuned so "832-555-0142" never wraps at 360px. */}
           <div className="flex items-center gap-2 pr-[4.25rem]">
             <a
               href={business.phoneHref}

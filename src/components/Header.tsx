@@ -118,9 +118,9 @@ export function Header({ lang, dict }: { lang: Lang; dict: Dictionary }) {
             aria-label={business.name}
             className="shrink-0 transition-opacity hover:opacity-80"
           >
-            {/* The wordmark is ~5.6:1, so h-8 renders ~180px wide — enough to
-                push the language toggle and menu trigger past a 390px viewport.
-                Step it down on the smallest screens. */}
+            {/* The wordmark is about 4.5:1, so h-8 renders about 145px wide.
+                Step it down on the smallest screens to leave room for the
+                language toggle and menu trigger at 390px. */}
             <Logo
               className="h-6 w-auto sm:h-8 md:h-9"
               primary={overlay ? "#ffffff" : "#25459a"}

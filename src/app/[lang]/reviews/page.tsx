@@ -4,9 +4,7 @@ import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
 import { CtaBand } from "@/components/CtaBand";
 import { Testimonials } from "@/components/Testimonials";
-import { ButtonLink } from "@/components/ui/Button";
 
-import { business } from "@/content/site";
 import { getDictionary, isLang, type Lang } from "@/lib/i18n";
 import { buildMetadata, breadcrumbSchema, JsonLd } from "@/lib/seo";
 
@@ -43,11 +41,7 @@ export default async function ReviewsPage({ params }: { params: Promise<{ lang: 
           { label: dict.nav.about, href: "/about-us" },
           { label: t.hero.title },
         ]}
-      >
-        <ButtonLink href={business.social.google} external size="lg">
-          {dict.common.viewAll}
-        </ButtonLink>
-      </PageHero>
+      />
 
       <Testimonials dict={dict} tone="paper" showHeading={false} />
 
